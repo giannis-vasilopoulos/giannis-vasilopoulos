@@ -53,17 +53,6 @@ I'm a **Senior Frontend Engineer** based in Athens, Greece 🇬🇷, with 8 year
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?style=flat-square&logo=amazon-aws&logoColor=white)
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Giannis's GitHub Stats](https://github-readme-stats.vercel.app/api?username=giannis-vasilopoulos&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=6366f1&icon_color=6366f1&text_color=e5e7eb&1)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=giannis-vasilopoulos&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=6366f1&text_color=e5e7eb&1)
-
-</div>
 
 ---
 
@@ -82,5 +71,5 @@ I'm open to **freelance projects**, **consulting**, and **interesting open-sourc
 ---
 
 <div align="center">
-  <sub>Built with care · Athens, Greece 🇬🇷</sub>
+  <sub>Built with care · Athens, Attiki, Greece 🇬🇷</sub>
 </div>
