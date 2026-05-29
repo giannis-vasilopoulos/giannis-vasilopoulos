@@ -2,7 +2,7 @@
 
 # Hi there, I'm Giannis 👋
 
-**Senior Frontend Engineer** · 8 years of experience building scalable web products
+**Senior Frontend Engineer** · 9 years of experience building scalable web products
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/giannis-vasilopoulos)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://giannis-vasilopoulos.com/)
