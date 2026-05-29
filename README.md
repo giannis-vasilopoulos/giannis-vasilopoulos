@@ -17,7 +17,7 @@
 I'm a **Senior Frontend Engineer** based in Athens, Greece 🇬🇷, with 8 years of experience crafting high-performance, accessible web applications.
 
 - 🚀 Currently leading **legacy-to-Next.js migration** initiatives — modernizing large-scale codebases and driving measurable performance improvements
-- 🏗️ **Tech lead background** — served as **Frontend Chapter Lead** for 3 years, mentoring engineers and shaping frontend architecture decisions
+- 🏗️ **Tech lead background** — served as **Frontend Chapter Lead** for 2 years, mentoring engineers and shaping frontend architecture decisions
 - ⚡ Focused on building **fast, type-safe, scalable** frontends with React and Next.js
 - 🌐 Experienced with both **GraphQL** and **REST** API integrations across complex product environments
 
