@@ -2,7 +2,7 @@
 
 # Giannis Vasilopoulos
 
-**Lead Frontend Engineer** · React & Next.js · 3D / Geospatial · AI-assisted development · since 2016
+**Lead Frontend Engineer** · Frontend Architecture · React & Next.js · 3D / Geospatial · since 2016
 
 [![Portfolio](https://img.shields.io/badge/site-giannis--vasilopoulos.com-0b0b0b?style=for-the-badge)](https://giannis-vasilopoulos.com/)
 [![CV](https://img.shields.io/badge/CV-PDF-D97706?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1vu0Vcj1kb4xUyVv8nj86yzJ-epk-WO30/view)
@@ -14,7 +14,7 @@
 
 ## About
 
-Lead Frontend Engineer in Athens, Greece, with nearly 10 years building high-scale React and Next.js applications. My work centres on performance, design systems, complex migrations and raising engineering standards.
+Lead Frontend Engineer in Athens, Greece, with nearly 10 years building high-scale React and Next.js applications. My work centres on frontend architecture, performance, design systems, complex migrations and raising engineering standards.
 
 **Now:** Lead Frontend Engineer, R&D & Geospatial, at **nvisionist** (2026–)
 
