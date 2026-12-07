@@ -1,75 +1,66 @@
 <div align="center">
 
-# Hi there, I'm Giannis 👋
+# Giannis Vasilopoulos
 
-**Senior Frontend Engineer** · 9 years of experience building scalable web products
+**Lead Frontend Engineer** · React & Next.js · 3D / Geospatial · AI-assisted development · since 2016
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/giannis-vasilopoulos)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://giannis-vasilopoulos.com/)
-[![CV](https://img.shields.io/badge/Resume-4F46E5?style=for-the-badge&logo=googledocs&logoColor=white)](https://drive.google.com/file/d/1vu0Vcj1kb4xUyVv8nj86yzJ-epk-WO30/view)
+[![Portfolio](https://img.shields.io/badge/site-giannis--vasilopoulos.com-0b0b0b?style=for-the-badge)](https://giannis-vasilopoulos.com/)
+[![CV](https://img.shields.io/badge/CV-PDF-D97706?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1vu0Vcj1kb4xUyVv8nj86yzJ-epk-WO30/view)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giannisvasilopoulos)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## About
 
-I'm a **Senior Frontend Engineer** based in Athens, Greece 🇬🇷, with 8 years of experience crafting high-performance, accessible web applications.
+Lead Frontend Engineer in Athens, Greece, with nearly 10 years building high-scale React and Next.js applications. My work centres on performance, design systems, complex migrations and raising engineering standards.
 
-- 🚀 Currently leading **legacy-to-Next.js migration** initiatives — modernizing large-scale codebases and driving measurable performance improvements
-- 🏗️ **Tech lead background** — served as **Frontend Chapter Lead** for 2 years, mentoring engineers and shaping frontend architecture decisions
-- ⚡ Focused on building **fast, type-safe, scalable** frontends with React and Next.js
-- 🌐 Experienced with both **GraphQL** and **REST** API integrations across complex product environments
+**Now:** Lead Frontend Engineer, R&D & Geospatial, at **nvisionist** (2026–)
 
----
+- Frontend architecture for 3D mapping and real-time geospatial monitoring platforms, built with React, TypeScript, **CesiumJS** and **Mapbox GL JS**.
+- Rendering, state and data-visualisation pipelines that handle dense spatial data and real-time telemetry while keeping frame rates smooth.
+- AI-assisted delivery across the development lifecycle, using structured prompting, automated verification and strict architecture and lint guardrails.
 
-## 🛠️ Tech Stack
+**Before**
 
-**Languages & Core**
+- **Better Collective**, Lead Frontend Engineer (2023–2026): led a cross-functional team through a migration to the Next.js App Router with ISR/SSG caching. Platform scalability rose 150%, Core Web Vitals reached 90+, and the site ranked **#1 for performance** among the company's sites.
+- **Vodafone**, Frontend Engineer, then Senior, then Frontend Chapter Lead (2020–2023): set the frontend chapter's technical roadmap and coding standards, and mentored engineers. A Next.js migration cut page load times by about 57%.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+## Featured: my portfolio, rebuilt in public
 
-**Frameworks & Libraries**
+[**portfolio-app-nextjs**](https://github.com/giannis-vasilopoulos/portfolio-app-nextjs) [![CI](https://github.com/giannis-vasilopoulos/portfolio-app-nextjs/actions/workflows/ci.yml/badge.svg)](https://github.com/giannis-vasilopoulos/portfolio-app-nextjs/actions/workflows/ci.yml)
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+- Step-by-step migration from the Pages Router, Bootstrap and Emotion to the App Router, Server Components, Tailwind v4 and shadcn/ui on Base UI. The site stays shippable after every PR.
+- [Architecture Decision Records](https://github.com/giannis-vasilopoulos/portfolio-app-nextjs/tree/master/docs/adr) for every real decision, including one I later reversed on evidence.
+- Every PR is at most 200 lines. CI runs type-aware oxlint, TypeScript 7 native, knip, Vitest, Playwright + axe and commitlint.
+- An AI-enabled development workflow, versioned in the repo: Claude Code skills, hooks and guardrails.
+- Component workbench: [Storybook](https://storybook.giannis-vasilopoulos.com).
 
-**Styling**
+## Stack
 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Styled Components](https://img.shields.io/badge/Styled_Components-DB7093?style=flat-square&logo=styled-components&logoColor=white)
+**Core:** TypeScript · JavaScript · React · Next.js (App Router, RSC) · React Native · Node.js
 
-**Tooling & Platforms**
+**Maps & 3D:** CesiumJS · Mapbox GL JS · real-time geospatial visualisation
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?style=flat-square&logo=amazon-aws&logoColor=white)
+**Data & state:** TanStack Query · Zustand · GraphQL · REST / OpenAPI · PostgreSQL · Redis · Drizzle ORM
 
----
+**UI:** Tailwind CSS · shadcn/ui · design systems · Recharts · Storybook
 
-## 🤝 Open for Collaboration
+**Quality:** Vitest · Playwright · axe · Core Web Vitals
 
-I'm open to **freelance projects**, **consulting**, and **interesting open-source collaborations** — especially around:
+**Tooling & platform:** Vite · Turborepo · pnpm · Docker · GitHub Actions · Vercel · AWS (Lambda)
 
-- 🔄 **Legacy-to-Next.js migrations** — from audit to production cutover
-- 🏎️ **Web performance optimization** — Core Web Vitals, Lighthouse, real-user metrics
-- 🧩 Design system architecture & component library setup
-- 🔗 GraphQL API integration & schema design
-- 👥 Frontend team processes & engineering culture
+**AI:** Claude Code · Cursor · LLM integration · AI-enabled SDLC guardrails
 
-**📬 Best way to reach me:** [LinkedIn](https://linkedin.com/in/giannis-vasilopoulos)
+## Open to
 
----
+Freelance, consulting and open-source work, especially:
 
-<div align="center">
-  <sub>Built with care · Athens, Attiki, Greece 🇬🇷</sub>
-</div>
+- **Legacy-to-Next.js migrations:** from audit to production cutover.
+- **Web performance:** Core Web Vitals, rendering strategy, caching.
+- **3D and geospatial frontends:** CesiumJS and Mapbox apps with real-time data.
+- **Design systems:** component libraries and design tokens.
+- **AI-assisted engineering:** introducing coding agents with guardrails that keep quality high.
+
+**Contact:** [LinkedIn](https://www.linkedin.com/in/giannisvasilopoulos) · [giannis-vasilopoulos.com](https://giannis-vasilopoulos.com/)
